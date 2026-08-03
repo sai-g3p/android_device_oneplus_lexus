@@ -353,10 +353,9 @@
          @see https://www.w3.org/TR/SVG/paths.html#PathData
          -->
     <string translatable="false" name="config_mainBuiltInDisplayCutout">
-        M 0,80
-        M -40,80
-        A 28,28 90 1,0 40,80
-        A 28,28 90 1,0 -40,80
+        M -38,83
+        A 38,38 90 1,0 38,83
+        A 38,38 90 1,0 -38,83
         Z
     </string>
 
@@ -368,8 +367,8 @@
          -->
     <string translatable="false" name="config_mainBuiltInDisplayCutoutRectApproximation">
         M -38,0
-        L -38,139
-        L 38,139
+        L -38,141
+        L 38,141
         L 38,0
         Z
     </string>
