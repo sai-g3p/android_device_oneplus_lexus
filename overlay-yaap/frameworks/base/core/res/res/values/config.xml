@@ -17,11 +17,13 @@ limitations under the License.
     <!-- Paths to the libraries that contain device specific key handlers -->
     <string-array name="config_deviceKeyHandlerLibs" translatable="false">
         <item>/system_ext/priv-app/TouchGestures/TouchGestures.apk</item>
+        <item>/system_ext/priv-app/PlusKey/PlusKey.apk</item>
     </string-array>
 
     <!-- Names of the key handler classes -->
     <string-array name="config_deviceKeyHandlerClasses" translatable="false">
         <item>com.android.touch.gestures.KeyHandler</item>
+        <item>com.android.pluskey.KeyHandler</item>
     </string-array>
 
     <!-- The default peak refresh rate for a given device. Change this value if you want to prevent
