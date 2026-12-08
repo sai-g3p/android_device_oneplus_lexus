@@ -88,7 +88,9 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libui_shim.so'),
     'vendor/etc/audio/sku_cliffs/audio_policy_configuration.xml': blob_fixup()
         .regex_replace('.*Bluetooth Audio HAL for hearing aid.*', '')
-        .regex_replace('.*bluetooth_qti_hearing_aid_audio_policy_configuration.xml.*', ''),
+        .regex_replace('.*bluetooth_qti_hearing_aid_audio_policy_configuration.xml.*', '')
+        .regex_replace(r'[ \t]*<mixPort name="haptics output"[^>]*>[\s\S]*?</mixPort>\r?\n', '')
+        .regex_replace(',haptics output|haptics output,', ''),
 
 }  # fmt: skip
 
