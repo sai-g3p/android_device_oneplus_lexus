@@ -11,7 +11,7 @@ ro.vendor.oplus.camera.backCamSize=50MP+8MP
 # Graphics
 ro.surface_flinger.game_default_frame_rate_override=144
 ro.surface_flinger.set_display_power_timer_ms=1000
-ro.surface_flinger.set_idle_timer_ms=80
+ro.surface_flinger.set_idle_timer_ms=501
 ro.surface_flinger.set_touch_timer_ms=200
 
 # USB
