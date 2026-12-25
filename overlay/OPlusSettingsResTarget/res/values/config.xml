@@ -29,4 +29,7 @@
 
     <!-- The radius of the enrollment progress bar, in dp -->
     <integer name="config_udfpsEnrollProgressBar" translatable="false">97</integer>
+
+    <!-- Allow smaller display sizes -->
+    <fraction name="display_density_min_scale">70%</fraction>
 </resources>
