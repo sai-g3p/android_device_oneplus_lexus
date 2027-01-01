@@ -21,11 +21,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946292893219971.xml
 
-$(call soong_config_set,qtidisplay,bitclk_rate_permissive,true)
-
-# Fingerprint
-$(call soong_config_set_bool,qtidisplay,oplus_udfps,true)
-
 # Init
 PRODUCT_PACKAGES += \
     init.oplus.lexus.rc
